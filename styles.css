@@ -64,6 +64,11 @@ a:hover { text-decoration-thickness: 2px; }
 }
 
 h1, h2, h3 { line-height: 1.2; text-wrap: balance; }
+body, h1, h2, h3 {
+  -webkit-hyphens: auto;
+  hyphens: auto;
+  overflow-wrap: break-word;
+}
 
 h1 {
   font-family: ui-serif, "New York", Georgia, "Times New Roman", serif;
