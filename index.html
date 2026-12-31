@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-jPxEzv8/ZVyqpEvJxFfW+Md93LJhBMO3HMnraUTEDj0='; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Bonilo</title>
+  <meta name="description" content="Bonilo is your recipe app for iPhone and iPad. Collect recipes, organize cookbooks and share them with other people over iCloud.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#fbf7ee">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#171d18">
+  <link rel="canonical" href="https://bonilo.terijaki.eu/">
+  <link rel="alternate" hreflang="de" href="https://bonilo.terijaki.eu/de/">
+  <link rel="alternate" hreflang="en" href="https://bonilo.terijaki.eu/">
+  <link rel="alternate" hreflang="x-default" href="https://bonilo.terijaki.eu/">
+  <script>if (new URLSearchParams(location.search).get("lang") !== "en" && (navigator.languages || [navigator.language]).some(function (l) { return l.startsWith("de"); })) location.replace("/de/");</script>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <div class="wrap">
+    <header class="header">
+      <a class="brand" href="/?lang=en"><img class="leaf" src="/images/app-icon.png" width="36" height="36" alt=""><span>Bonilo</span></a>
+      <nav aria-label="Language">
+        <a class="lang" href="/de/" hreflang="de" lang="de">Deutsch</a>
+      </nav>
+    </header>
+    <main id="content">
+      <section class="hero">
+        <div>
+          <p class="eyebrow">Your personal recipe book</p>
+          <h1>Bonilo</h1>
+          <p class="lead">Bonilo helps you collect your recipes, organize them into cookbooks and keep them handy while you cook. Your recipes live on your device and can sync through your private iCloud.</p>
+          <!-- After the first release, replace this with the official "Download on the App Store" badge and app link. -->
+          <button class="button coming-soon" type="button" disabled aria-disabled="true">Coming soon to the App Store</button>
+        </div>
+        <img class="hero-art" src="/images/mascot-red.webp" width="551" height="720" alt="Bonilo mascot: a red clay bell pepper wearing an apron" fetchpriority="high">
+      </section>
+    </main>
+    <footer class="footer">
+      <p>Bonilo by Björn Kohnen</p>
+      <nav aria-label="Footer">
+        <a href="/support/">Support</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="mailto:mail@terijaki.eu?subject=Bonilo">mail@terijaki.eu</a>
+      </nav>
+    </footer>
+  </div>
+</body>
+</html>
